@@ -5,7 +5,7 @@ ChiTu 脚手架已经为开发人员配置好了使用 ChiTu 所需要第三方�
 
 *步聚：*
 
-* 运行命令行窗口，并进入开发目录
+* 运行命令行窗口，并进入开发目录（项目放置的文件夹）
 * 在命令窗口执行命令：
 git clone https://github.com/ansiboy/chitu-mobile-scaffold
 
